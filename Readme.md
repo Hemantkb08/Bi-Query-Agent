@@ -3,9 +3,8 @@
 Ask a question about event expenses in plain English and get the answer back as a number, a table and a chart. No SQL needed.
 
 ![Dashboard screenshot]
-/home/hemant/Bi-Query-Agent/images/Bi-SQl Query.png
-/home/hemant/Bi-Query-Agent/images/table&chart.png
-
+![Asking a question and seeing the generated SQL](images/dashboard-query.png)
+![Results table and chart](images/table-and-chart.png)
 > This project is based on the kind of expense tracking STC IIT Roorkee does for its events. All the data in it is **simulated**. I made it up for the demo.
 
 ## Why I built this
